@@ -55,7 +55,7 @@ export const SignIn = () => {
                 </button>
             </form>
             <p className="mt-4">
-                New here? <Link to="/signup">Sign up</Link>
+                Not yet on the path to being a ninja yet? <Link to="/signup">Sign up</Link>
             </p>
         </div>
     )
