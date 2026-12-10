@@ -9,7 +9,21 @@ import { SignUp } from "@/pages/SignUp";
 
 function ShiftRounds(){
     return (
+        <main>
         <h1> Rack R-07 </h1>
+        <label>
+            <input type="checkbox" />
+            Rack temperature
+        </label>
+        <label>
+            <input type="checkbox" />
+            UPS status
+        </label>
+        <label>
+            <input type="checkbox" />
+            Network link
+        </label>
+        </main>
     )
 }
 
