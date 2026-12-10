@@ -1,5 +1,8 @@
 {
   "name": "ninja-school-api",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
