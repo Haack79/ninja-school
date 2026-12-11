@@ -12,13 +12,20 @@ function ShiftRounds(){
     const [upsChecked, setUpsChecked] = useState(false);
     const [rackTemperature, setRackTempurature] = useState(false)
     const [networkLink, setNetworkLink] = useState(false);
+    const [observation, setObservation] = useState("");
     const completedCount = Number(upsChecked) + Number(rackTemperature) + Number(networkLink)
-    return (
-        
+    return (        
         <main>
         <h1> Rack R-07 </h1>
         <p>{completedCount} of 3 complete</p>
         <label>
+            Observation
+            <textarea
+                value={observation}
+                onChange={(event) => setObservation(event.currentTarget.value)}
+            />
+        </label>
+            <label>
             <input type="checkbox" 
                    checked={rackTemperature}
                    onChange={(event) => setRackTempurature(event.currentTarget.checked)}
