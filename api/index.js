@@ -11,6 +11,13 @@ app.get("/api/health", (_request, response) => {
     })
 })
 
+app.get("/api/racks/R-07/checks", (_request, response) => {
+    response.json({
+        rackId: "R-07",
+        checks: ["Rack temperature", "UPS status", "Network link"],
+    })
+})
+
 app.listen(port, host, (error) => {
     if (error) {
         throw error
