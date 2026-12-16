@@ -36,7 +36,7 @@ export const Missions = () => {
     return (
         <div className="missions-page">
             <div className="missions-container">
-                <h1>Missions</h1>
+                <h1>Missions</h1> <p>missions count {missions.length} </p>
                 {missions.map((mission) => (
                     <MissionCard key={mission.id} mission={mission} />
                 ))}
